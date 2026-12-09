@@ -1,0 +1,363 @@
+html {
+    scroll-padding-top: 72px;
+}
+
+body {
+    margin: 0;
+    font-family: Merriweather, serif;
+    color: #1a1112;
+    background: #f5efef;
+}
+
+.text-gold {
+    color: #ffd700 !important;
+    text-shadow: 0 2px 8px rgba(255, 215, 0, 0.35);
+}
+
+#mainNav {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background: rgba(20, 12, 13, 0.92);
+    transition: background-color 0.2s ease, padding 0.2s ease, box-shadow 0.2s ease;
+}
+
+#mainNav.navbar-shrink {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    background: #160e0f;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.28);
+}
+
+#mainNav .navbar-brand {
+    font-family: "Merriweather Sans", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+#mainNav.navbar-shrink .navbar-brand {
+    color: #fff;
+}
+
+#mainNav .navbar-logo {
+    width: 2.25rem;
+    height: 2.25rem;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+#mainNav .nav-link {
+    font-family: "Merriweather Sans", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+#mainNav.navbar-shrink .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+#mainNav .nav-link:hover,
+#mainNav .nav-link.active {
+    color: #c85a67;
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.navbar-shrink .navbar-toggler {
+    border-color: rgba(33, 37, 41, 0.25);
+}
+
+.navbar-shrink .navbar-toggler-icon {
+    filter: none;
+}
+
+.masthead {
+    min-height: 100vh;
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    background: linear-gradient(rgba(58, 8, 17, 0.78), rgba(10, 8, 8, 0.88)),
+                url("../assets/img/batik-gubuk-keramat.jpg?v=20261125") center / cover no-repeat;
+}
+
+.masthead h1 {
+    max-width: 100%;
+    margin: 0 auto;
+    font-family: "Merriweather Sans", sans-serif;
+    font-size: clamp(2.2rem, 6vw, 5.5rem);
+    line-height: 1.08;
+}
+
+.secret-title {
+    display: inline-block;
+    letter-spacing: 0.04em;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    animation: secret-title-reveal 1.4s ease-out both,
+               secret-title-glow 3s ease-in-out 1.4s infinite,
+               moving-title 8s ease-in-out 1.4s infinite;
+}
+
+#mainNav .navbar-brand.moving-title {
+    display: inline-block;
+    animation: moving-title 8s ease-in-out 1.4s infinite;
+}
+
+@keyframes moving-title {
+    0%, 100% {
+        transform: translateX(-10px);
+    }
+    50% {
+        transform: translateX(10px);
+    }
+}
+
+@keyframes secret-title-reveal {
+    0% {
+        opacity: 0;
+        transform: translateY(28px) scale(0.94);
+        filter: blur(8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+@keyframes secret-title-glow {
+    0%, 100% {
+        text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+    50% {
+        text-shadow: 0 4px 24px rgba(255, 255, 255, 0.55);
+    }
+}
+
+.text-white-75 {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.font-weight-bold {
+    font-weight: 700 !important;
+}
+
+.divider {
+    max-width: 3.25rem;
+    height: 0.2rem;
+    margin: 1.5rem auto;
+    border: 0;
+    background: #8f1d2c;
+    opacity: 1;
+}
+
+.divider-light {
+    background: #fff;
+}
+
+.page-section {
+    padding: 8rem 0;
+}
+
+.bg-primary {
+    background: #741522 !important;
+}
+
+.bg-dark {
+    background: #151011 !important;
+}
+
+.bg-light {
+    background: #ede3e4 !important;
+}
+
+#services {
+    background: #741522;
+}
+
+#services .text-muted {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.text-primary {
+    color: #8f1d2c !important;
+}
+
+.brotherhood-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: inline-block;
+    object-fit: contain;
+}
+
+.creative-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: inline-block;
+    object-fit: contain;
+}
+
+.btn {
+    border-radius: 0.25rem;
+}
+
+.btn-primary {
+    background: #7d1725;
+    border-color: #7d1725;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background: #4f0b15;
+    border-color: #4f0b15;
+}
+
+.btn-xl {
+    padding: 1.25rem 2.25rem;
+    font-family: "Merriweather Sans", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.btn-light {
+    color: #212529;
+}
+
+#portfolio .portfolio-box {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+#portfolio .portfolio-box-caption {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    background: rgba(93, 13, 25, 0.92);
+    transition: opacity 0.25s ease;
+}
+
+#portfolio .portfolio-box:hover .portfolio-box-caption {
+    opacity: 1;
+}
+
+.project-category,
+.project-name {
+    font-family: "Merriweather Sans", sans-serif;
+}
+
+.project-category {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.project-name {
+    font-size: 1.2rem;
+}
+
+.form-control {
+    min-height: 3.5rem;
+}
+
+.form-control:focus {
+    border-color: #8f1d2c;
+    box-shadow: 0 0 0 0.25rem rgba(143, 29, 44, 0.25);
+}
+
+footer.bg-light {
+    background: #151011 !important;
+    color: #cbbfc1;
+}
+
+footer.bg-light .text-muted {
+    color: #cbbfc1 !important;
+}
+
+@media (max-width: 991.98px) {
+    #mainNav {
+        background: #160e0f;
+    }
+
+    #mainNav .navbar-brand,
+    #mainNav .nav-link {
+        color: #fff;
+    }
+
+    #mainNav .navbar-collapse {
+        padding: 0.75rem 0;
+    }
+
+    .navbar-toggler {
+        border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .navbar-toggler-icon {
+        filter: invert(1);
+    }
+
+    .masthead {
+        min-height: 78vh;
+        padding-top: 7rem;
+        padding-bottom: 4rem;
+    }
+
+    .page-section {
+        padding: 5rem 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    #mainNav .navbar-brand {
+        max-width: 240px;
+        font-size: 0.75rem;
+    }
+
+    .masthead h1 {
+        font-size: clamp(1.75rem, 9vw, 2.5rem);
+        letter-spacing: 0.02em;
+    }
+
+    .moving-title {
+        animation-duration: 10s;
+    }
+
+    @keyframes moving-title {
+        0%, 100% {
+            transform: translateX(-4px);
+        }
+        50% {
+            transform: translateX(4px);
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+    }
+
+    .secret-title {
+        animation: none;
+    }
+
+    #mainNav .navbar-brand.moving-title {
+        animation: none;
+    }
+
+    #portfolio .portfolio-box-caption {
+        transition: none;
+    }
+}
